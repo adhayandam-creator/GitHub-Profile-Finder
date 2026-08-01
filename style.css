@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+.container{
+    width:430px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    color:white;
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+}
+
+h1{
+    margin-bottom:25px;
+    color:#58a6ff;
+    font-size:30px;
+    text-shadow:0 0 10px rgba(88,166,255,.5);
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.search-box input{
+    flex:1;
+    padding:13px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    background:#f5f5f5;
+}
+
+.search-box button{
+    padding:13px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(45deg,#238636,#2ea043);
+    transition:.3s;
+}
+
+.search-box button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 18px #2ea043;
+}
+
+#profile{
+    margin-top:20px;
+    animation:fade .6s;
+}
+
+#profile img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #58a6ff;
+    box-shadow:0 0 20px rgba(88,166,255,.7);
+    margin-bottom:20px;
+}
+
+#profile h2{
+    margin-bottom:12px;
+    color:#58a6ff;
+}
+
+#profile p{
+    background:rgba(255,255,255,.12);
+    padding:10px;
+    border-radius:10px;
+    margin:10px 0;
+    color:#f0f0f0;
+}
+
+#profile a{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:10px;
+    color:white;
+    background:linear-gradient(45deg,#6a11cb,#2575fc);
+    transition:.3s;
+    font-weight:bold;
+}
+
+#profile a:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px #2575fc;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:500px){
+
+.container{
+    width:92%;
+}
+
+.search-box{
+    flex-direction:column;
+}
+
+.search-box button{
+    width:100%;
+}
+
+}
